@@ -357,4 +357,36 @@
   359  ss -s
   360  man watch
   361  watch -n 5 ss -tan
+363  zenity
+  364  man zenity
+  365  cd ~/Documents
+  366  vi file1
+  367  ls
+  368  vi file2
+  369  ls
+  370  cat file1
+  371  sort file1
+  372  sort file2
+  373  diff file1 file2
+  374  diff -q file1 file2
+  375  sort file1 > s1
+  376  sort file2 > s2
+  377  diff -q s1 s2
+  378  touch portmonitor.sh
+  379  ls
+  380  ls -l
+  381  chmod +x portmonitor.sh
+  382  ls -l
+  383  ./portmonitor.sh
+  384  bash portmonitor.sh
+  385  man test
+  386  zenity --warning --text "Alert! Change in port status"
+  387  bash portmonitor.sh
+  388  lsof -i
+  389  sudo lsof -i
+  390  bash portmonitor.sh
+  391  bash portmonitor.sh\
+  392  bash portmonitor.sh
+  393  ss -s
+  394  ss -tan
 ```
